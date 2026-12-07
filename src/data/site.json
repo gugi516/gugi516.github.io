@@ -519,7 +519,7 @@
       "_help": "cover 필드는 public/books/covers/ 기준 절대 경로 (예: '/books/covers/book_01_new_normal_city.jpg'). url 필드는 구매·소개 페이지 외부 링크 (예: yes24, 교보문고, 출판사 페이지). 둘 다 없으면 빈 문자열.",
       "label": { "ko": "저서", "en": "Books" },
       "items": [
-        {"date": "2021", "cover": "", "url": "", "publisher": {"ko": "Seoul National University Press", "en": "Seoul National University Press"}, "isbn": "9788952130976", "authors": {"ko": "김세훈, 장국화, 문지훈, 원세형, 김영은, 김하영, 최경인, 이소영", "en": "김세훈, 장국화, 문지훈, 원세형, 김영은, 김하영, 최경인, 이소영"}, "title": {"ko": "Smart Land Management and Planning Interventions: Learning from South Korea’s Half-century Experiences", "en": "Smart Land Management and Planning Interventions: Learning from South Korea’s Half-century Experiences"}},
+        {"date": "2021", "cover": "/books/covers/2021_SmartLandManagement.jpg", "url": "", "publisher": {"ko": "Seoul National University Press", "en": "Seoul National University Press"}, "isbn": "9788952130976", "authors": {"ko": "김세훈, 장국화, 문지훈, 원세형, 김영은, 김하영, 최경인, 이소영", "en": "김세훈, 장국화, 문지훈, 원세형, 김영은, 김하영, 최경인, 이소영"}, "title": {"ko": "Smart Land Management and Planning Interventions: Learning from South Korea’s Half-century Experiences", "en": "Smart Land Management and Planning Interventions: Learning from South Korea’s Half-century Experiences"}},
         {"date": "2021/02/06", "cover": "/books/covers/2021_NewNormalCity.jpg", "url": "", "publisher": {"ko": "어반이슈", "en": "Urban Issue"}, "isbn": "9791197343100", "authors": {"ko": "요즘도시, 장국화, 이승현, 김지환, 강유진, 이성인", "en": "요즘도시, 장국화, 이승현, 김지환, 강유진, 이성인"}, "title": {"ko": "뉴노멀도시", "en": "New Normal City"}}
       ]
     }
