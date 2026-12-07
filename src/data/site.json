@@ -122,7 +122,7 @@
   },
 
   "publications": {
-    "_help": "역할(role): 'first' = 1저자, 'co' = 공저자. 등재구분(index): 'SCIE' / 'ESCI' / 'KCI' — xlsx Publications 시트의 Index 열이 정본이며 _sync_site.py 가 채웁니다(직접 수정 금지). cover/pdf 필드는 public/papers/ 기준 절대 경로 (예: '/papers/covers/pub_07_xxx.jpg'). 파일 없으면 빈 문자열로 두세요.",
+    "_help": "역할(role): 'first' = 1저자, 'co' = 공저자. 등재구분(index): 'SCIE' / 'ESCI' / 'KCI' — xlsx Publications 시트의 Index 열이 정본이며 _sync_site.py 가 채웁니다(직접 수정 금지). cover/pdf 필드는 public/papers/ 기준 절대 경로 (예: '/papers/covers/pub_07_xxx.jpg'). 파일 없으면 빈 문자열로 두세요. funding 필드는 지원 과제 사사(ko/en) — 표시용이라 site.json 이 정본이며(xlsx 에 해당 컬럼 없음, _sync_site.py 가 건드리지 않음) 사사가 없는 논문은 필드를 생략합니다. 복수 과제번호는 괄호 안에 쉼표로 나열.",
     "eyebrow": "03 — PUBLICATIONS",
     "title": { "ko": "게재 논문", "en": "Publications" },
     "intro": { "ko": "Peer-reviewed 학술논문 목록. 최신 순으로 정렬.", "en": "Peer-reviewed publications, sorted by most recent." },
@@ -141,6 +141,7 @@
         "doi": "10.17208/jkpa.2026.11.61.6.143",
         "cover": "/papers/covers/2026_JKPA_An-Exploratory-Study.webp",
         "pdf":   "/papers/pdfs/2026_JKPA_An-Exploratory-Study.pdf",
+        "funding": { "ko": "사사: 한국연구재단 (2025S1A5A8005251)", "en": "Funding: National Research Foundation of Korea (2025S1A5A8005251)" },
         "authors": ["Gukhwa Jang"],
         "journalKo": "국토계획 (대한국토·도시계획학회지)",
         "authorsKo": ["장국화"],
@@ -161,6 +162,7 @@
         "doi": "",
         "cover": "",
         "pdf":   "",
+        "funding": { "ko": "사사: 한국연구재단 (RS-2024-00461971)", "en": "Funding: National Research Foundation of Korea (RS-2024-00461971)" },
         "authors": ["Lee, S.", "Jang, G."],
         "journalKo": "게재 확정 (출판 예정)",
         "authorsKo": ["이승현", "장국화"],
@@ -181,6 +183,7 @@
         "doi": "",
         "cover": "",
         "pdf":   "",
+        "funding": { "ko": "사사: 한국연구재단 (RS-2024-00461971)", "en": "Funding: National Research Foundation of Korea (RS-2024-00461971)" },
         "authors": ["Choi, J.", "Jang, G.", "Kim, D."],
         "journalKo": "게재 확정 (출판 예정)",
         "title": {
@@ -200,6 +203,7 @@
         "doi": "",
         "cover": "",
         "pdf":   "",
+        "funding": { "ko": "사사: 한국연구재단 (RS-2024-00461971)", "en": "Funding: National Research Foundation of Korea (RS-2024-00461971)" },
         "authors": ["Kang, S.", "Jang, G.", "Kim, D."],
         "journalKo": "게재 확정 (출판 예정)",
         "title": {
@@ -219,6 +223,7 @@
         "doi": "10.1016/j.scs.2026.107502",
         "cover": "/papers/covers/2026_SCS_What-health-risks.webp",
         "pdf":   "",
+        "funding": { "ko": "사사: 한국연구재단 (RS-2023-00273898)", "en": "Funding: National Research Foundation of Korea (RS-2023-00273898)" },
         "authors": ["Gukhwa Jang", "Youngmee Jeon", "Youngsoo You", "Hyung Rae Cho"],
         "title": {
           "ko": "What health risks arise in shrinking cities? A systematic review",
@@ -237,6 +242,7 @@
         "doi": "10.13087/kosert.2026.29.2.41",
         "cover": "/papers/covers/2026_KOSERT_Comparing-LST-Estimation.webp",
         "pdf":   "/papers/pdfs/2026_KOSERT_Comparing-LST-Estimation.pdf",
+        "funding": { "ko": "사사: 한국연구재단 (RS-2024-00461971)", "en": "Funding: National Research Foundation of Korea (RS-2024-00461971)" },
         "authors": ["Seunghyeon Lee", "Gukhwa Jang", "Youngkeun Song", "Sung-Ho Kil"],
         "journalKo": "한국환경복원기술학회지",
         "authorsKo": ["이승현", "장국화", "송영근", "길승호"],
@@ -257,6 +263,7 @@
         "doi": "10.17208/jkpa.2025.12.60.7.80",
         "cover": "/papers/covers/2025_JKPA_Climate-Gentrification.webp",
         "pdf":   "/papers/pdfs/2025_JKPA_Climate-Gentrification.pdf",
+        "funding": { "ko": "사사: 한국연구재단 (RS-2024-00461971, RS-2024-00452536)", "en": "Funding: National Research Foundation of Korea (RS-2024-00461971, RS-2024-00452536)" },
         "authors": ["Gukhwa Jang", "DaHyun Kim"],
         "journalKo": "국토계획 (대한국토·도시계획학회지)",
         "authorsKo": ["장국화", "김다현"],
@@ -277,6 +284,7 @@
         "doi": "10.1038/s44284-025-00278-y",
         "cover": "/papers/covers/2025_NatCities_Association-between.webp",
         "pdf":   "",
+        "funding": { "ko": "사사: 한국연구재단 (RS-2024-00359695)", "en": "Funding: National Research Foundation of Korea (RS-2024-00359695)" },
         "authors": ["Gukhwa Jang", "Saehoon Kim", "Jae Seung Lee"],
         "authorsKo": ["Gukhwa Jang", "Saehoon Kim", "Jae Seung Lee"],
         "title": {
@@ -296,6 +304,7 @@
         "doi": "10.1016/j.buildenv.2022.109517",
         "cover": "/papers/covers/2022_BAE_Planning-scenarios.webp",
         "pdf":   "",
+        "funding": { "ko": "사사: 한국연구재단 (NRF-2020R1A2C4002751)", "en": "Funding: National Research Foundation of Korea (NRF-2020R1A2C4002751)" },
         "authors": ["Gukhwa Jang", "Saehoon Kim", "Jae Seung Lee"],
         "authorsKo": ["Gukhwa Jang", "Saehoon Kim", "Jae Seung Lee"],
         "title": {
@@ -315,6 +324,7 @@
         "doi": "10.1016/j.uclim.2021.100924",
         "cover": "/papers/covers/2021_UC_Are-decline-oriented.webp",
         "pdf":   "",
+        "funding": { "ko": "사사: 한국연구재단 (NRF-2020R1A2C4002751)", "en": "Funding: National Research Foundation of Korea (NRF-2020R1A2C4002751)" },
         "authors": ["Gukhwa Jang", "Saehoon Kim"],
         "authorsKo": ["Gukhwa Jang", "Saehoon Kim"],
         "title": {

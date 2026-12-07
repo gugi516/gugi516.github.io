@@ -116,5 +116,13 @@ const figuresJson = JSON.stringify(figures);
         ))
       )}
     </p>
+
+    <!-- Funding acknowledgment (표시용 필드 — 있을 때만) -->
+    {paper.funding && (
+      <p class="type-body-sm text-base-content/45 leading-snug mt-0.5">
+        <span data-only="ko">{paper.funding.ko}</span>
+        <span data-only="en">{paper.funding.en}</span>
+      </p>
+    )}
   </div>
 </div>

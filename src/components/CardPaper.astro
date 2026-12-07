@@ -212,6 +212,14 @@ const coverSrc = paper.cover
       )}
     </p>
 
+    <!-- Funding acknowledgment (표시용 필드 — 있을 때만) -->
+    {paper.funding && (
+      <p class="type-body-sm text-base-content/45 mb-3 leading-snug">
+        <span data-only="ko">{paper.funding.ko}</span>
+        <span data-only="en">{paper.funding.en}</span>
+      </p>
+    )}
+
     <!-- Action buttons: PDF + Web -->
     <div class="flex items-center gap-2 pt-3 border-t border-base-300/40 mt-auto">
       {hasPdf ? (
