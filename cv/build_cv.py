@@ -107,7 +107,8 @@ _KEEP_WORDS = ["LiDAR", "GEDI", "XGBoost", "UAV", "ALS", "MLS", "RGB", "DEM", "D
 _KEEP = {re.sub(r"[^a-z0-9]", "", w.lower()): w for w in _KEEP_WORDS}
 
 # 여러 단어로 된 고유명사 — 단어 단위 보호로는 잡히지 않아 변환 후 되돌린다
-_KEEP_PHRASES = ["Gyeonggi-do Province", "Republic of Korea", "World Forestry Congress",
+_KEEP_PHRASES = ["Gyeonggi-do Province", "Republic of Korea", "South Korea",
+                 "World Forestry Congress",
                  "Consumer Electronics Show", "Seoul National University"]
 
 
