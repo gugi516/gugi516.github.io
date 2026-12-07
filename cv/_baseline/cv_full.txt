@@ -30,7 +30,7 @@ APA 7th.  Name in bold = author; † = first author.  Impact Factor / quartile s
 10. 이승현·장국화 (2026). 국내 조경 분야 종사자의 생성형 AI 활용 실태 연구: 과업 단위 활용과 직무군에 따른 차이를 중심으로. 게재 확정 (출판 예정).
 11. 장국화†·김다현 (2025). 기후 젠트리피케이션: 이론, 측정, 동인의 체계적 문헌고찰. 국토계획 (대한국토·도시계획학회지), 60(7), 80–91. https://doi.org/10.17208/jkpa.2025.12.60.7.80  · KCI
 Manuscripts Under Review
-APA 7th.  Name in bold = author; † = first author.  (9 manuscripts; first-author listed first)
+APA 7th.  Name in bold = author; † = first author.  (11 manuscripts; first-author listed first)
 1. Yoo, Y., Jeon, Y., Cho, H., & Jang, G. How Do Shrinking Cities Restructure? A Three-Zone Analysis of Spatial Differentiation in South Korea [In preparation].
 2. Cho, H., Jang, G., Yoo, Y., & Jeon, Y. The morphological paradox of fine-grained urban form: Resilience in shrinking neighbourhoods [In revision].
 3. Jeon, Y., Yoo, Y., Cho, H., & Jang, G. Spatiotemporal dynamics of population in South Korea’s medium-sized cities: Expanding the model of urban development stages from an urban shrinkage perspective [Submitted to SCIE journal].
@@ -40,6 +40,8 @@ APA 7th.  Name in bold = author; † = first author.  (9 manuscripts; first-auth
 7. Jang, G.† Dynamics of (im)mobility under five climate risks: Evidence from a nationwide scenario survey in South Korea [Submitted to SCIE journal].
 8. Koo, S., Jang, G., & Kim, D. Does Climate Gentrification Occur in Korea?: A Municipal Panel Analysis of the Effects of Flood, Earthquake, and Heat Exposure on Land Prices and Residential Composition [Submitted to KCI journal]. Journal of Korea Planning Association.  · Dec 2026
 9. Jang, G.†, Ha, J., & Cho, H. Rethinking thermal comfort in a residential superblock in Seoul: Microclimatic responses to development pathways [Submitted to SCIE journal].
+10. Ha, J., Cho, H., & Jang, G. Planting Design Strategies for Improving Urban Park Thermal Environments: An ENVI-met Simulation Study in Washington [In preparation].
+11. Cho, H., Ha, J., & Jang, G. Microclimatic Implications of 15-Minute City Planning: A Scenario-Based Simulation Study in Shanghai [In preparation].
 Books
 1.  (2021). Smart Land Management and Planning Interventions: Learning from South Korea’s Half-century Experiences. Seoul National University Press. ISBN 9788952130976.
 2.  (2021). New Normal City. Urban Issue. ISBN 9791197343100.

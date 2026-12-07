@@ -366,7 +366,9 @@
         {"role": "corresponding", "date": "", "journal": "", "status": {"ko": "Submitted to SCIE journal", "en": "Submitted to SCIE journal"}, "authors": ["Oh, J.", "Jang, G.", "Kim, D."], "title": "Post-disaster gentrification in the wake of Hurricane Harvey: Flood exposure and neighborhood change in Harris County"},
         {"role": "first & corresponding", "date": "", "journal": "", "status": {"ko": "Submitted to SCIE journal", "en": "Submitted to SCIE journal"}, "authors": ["Jang, G."], "title": "Dynamics of (im)mobility under five climate risks: Evidence from a nationwide scenario survey in South Korea"},
       {"role": "co", "date": "2026/12", "journal": "Journal of Korea Planning Association", "status": {"ko": "Submitted to KCI journal", "en": "Submitted to KCI journal"}, "authors": ["Koo, S.", "Jang, G.", "Kim, D."], "title": "한국에서도 기후 젠트리피케이션이 성립하는가?: 침수·지진·폭염 노출이 지가와 거주자 구성에 미치는 영향에 관한 시군구 패널분석"},
-        {"role": "first", "date": "", "journal": "", "status": {"ko": "Submitted to SCIE journal", "en": "Submitted to SCIE journal"}, "authors": ["Jang, G.", "Ha, J.", "Cho, H."], "title": "Rethinking thermal comfort in a residential superblock in Seoul: Microclimatic responses to development pathways"}
+        {"role": "first", "date": "", "journal": "", "status": {"ko": "Submitted to SCIE journal", "en": "Submitted to SCIE journal"}, "authors": ["Jang, G.", "Ha, J.", "Cho, H."], "title": "Rethinking thermal comfort in a residential superblock in Seoul: Microclimatic responses to development pathways"},
+        {"role": "co", "date": "", "journal": "", "status": {"ko": "In preparation", "en": "In preparation"}, "authors": ["Ha, J.", "Cho, H.", "Jang, G."], "title": "Planting Design Strategies for Improving Urban Park Thermal Environments: An ENVI-met Simulation Study in Washington"},
+        {"role": "co", "date": "", "journal": "", "status": {"ko": "In preparation", "en": "In preparation"}, "authors": ["Cho, H.", "Ha, J.", "Jang, G."], "title": "Microclimatic Implications of 15-Minute City Planning: A Scenario-Based Simulation Study in Shanghai"}
       ]
     }
   },
