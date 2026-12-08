@@ -36,6 +36,9 @@ const sortedPublications = [...publications].sort((a, b) => {
 // 게재 확정 건이라 KCI 그룹에 함께 둔다 (2026-11-02 사용자 지시). index 가 채워지면 그 값을 따른다.
 const sciPubs = sortedPublications.filter(isIntl);
 const kciPubs = sortedPublications.filter((p) => !isIntl(p));
+// 롤링 카드 순서 — 그룹 구분 없이 출판일 최신순 (아래 목록은 국제→KCI 그룹 정렬 유지)
+const cardPublications = [...publications].sort((a, b) =>
+  pubDateKey(b).localeCompare(pubDateKey(a)));
 
 // Manuscripts under review — status 로 두 그룹 분리.
 //   status.en 에 'preparation' 이 들어가면 '작성 중', 그 밖의 status 는 전부 '심사·수정 중'.
@@ -308,7 +311,7 @@ const invitedTypeLabels =
         </div>
       </div>
       <div class="cards-row flex gap-2.5 sm:gap-4 overflow-x-auto snap-x -mx-2 px-2 pt-2 -mt-2 pb-4 mb-6">
-        {sortedPublications.map((p) => (
+        {cardPublications.map((p) => (
           <div class="w-[72vw] sm:w-[300px] lg:w-[320px] shrink-0 snap-start grid">
             <CardPaper paper={p} />
           </div>
