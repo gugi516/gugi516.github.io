@@ -306,8 +306,12 @@ const invitedTypeLabels =
           <span data-only="ko">{site.publications.groupSci.ko}</span>
           <span data-only="en">{site.publications.groupSci.en}</span>
         </p>
-        <div class="grid grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-4">
-          {sciPubs.map((p) => <CardPaper paper={p} />)}
+        <div class="flex gap-2.5 sm:gap-4 overflow-x-auto snap-x -mx-2 px-2 pt-2 -mt-2 pb-4">
+          {sciPubs.map((p) => (
+            <div class="w-[72vw] sm:w-[300px] lg:w-[320px] shrink-0 snap-start grid">
+              <CardPaper paper={p} />
+            </div>
+          ))}
         </div>
         {kciPubs.length > 0 && (
           <>
@@ -315,8 +319,12 @@ const invitedTypeLabels =
               <span data-only="ko">{site.publications.groupKci.ko}</span>
               <span data-only="en">{site.publications.groupKci.en}</span>
             </p>
-            <div class="grid grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-4">
-              {kciPubs.map((p) => <CardPaper paper={p} />)}
+            <div class="flex gap-2.5 sm:gap-4 overflow-x-auto snap-x -mx-2 px-2 pt-2 -mt-2 pb-4">
+              {kciPubs.map((p) => (
+                <div class="w-[72vw] sm:w-[300px] lg:w-[320px] shrink-0 snap-start grid">
+                  <CardPaper paper={p} />
+                </div>
+              ))}
             </div>
           </>
         )}
