@@ -64,6 +64,7 @@ export type UnderReviewItem = {
   status: Bi;
   authors: string[];
   title: string;
+  funding?: Bi;          // 지원 과제 사사 (표시용 — site.json 이 정본, 없으면 필드 생략)
 };
 
 export type Conference = {
