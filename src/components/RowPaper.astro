@@ -115,14 +115,15 @@ const figuresJson = JSON.stringify(figures);
           <>{i > 0 ? ", " : ""}{isSelfAuthor(a) ? <strong class="font-bold text-primary">{a}</strong> : a}</>
         ))
       )}
+      {paper.funding && (
+        <>
+          <span class="mx-1.5 text-base-content/30">·</span>
+          <span class="text-base-content/45">
+            <span data-only="ko">{paper.funding.ko}</span>
+            <span data-only="en">{paper.funding.en}</span>
+          </span>
+        </>
+      )}
     </p>
-
-    <!-- Funding acknowledgment (표시용 필드 — 있을 때만) -->
-    {paper.funding && (
-      <p class="type-body-sm text-base-content/45 leading-snug mt-0.5">
-        <span data-only="ko">{paper.funding.ko}</span>
-        <span data-only="en">{paper.funding.en}</span>
-      </p>
-    )}
   </div>
 </div>

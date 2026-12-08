@@ -381,13 +381,16 @@ const invitedTypeLabels =
                       ))}
                       <span class="mx-1.5 text-base-content/30">·</span>
                       <span class="italic">{m.journal}</span>
+                      {m.funding && (
+                        <>
+                          <span class="mx-1.5 text-base-content/30">·</span>
+                          <span class="text-base-content/45">
+                            <span data-only="ko">{m.funding.ko}</span>
+                            <span data-only="en">{m.funding.en}</span>
+                          </span>
+                        </>
+                      )}
                     </p>
-                    {m.funding && (
-                      <p class="type-body-sm text-base-content/45 leading-snug mt-0.5">
-                        <span data-only="ko">{m.funding.ko}</span>
-                        <span data-only="en">{m.funding.en}</span>
-                      </p>
-                    )}
                   </div>
                 </div>
               ))}
