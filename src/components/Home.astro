@@ -3,7 +3,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import L from "./L.astro";
 import CardPaper from "./CardPaper.astro";
 import RowPaper from "./RowPaper.astro";
-import ViewToggle from "./ViewToggle.astro";
 import FigureCarousel from "./FigureCarousel.astro";
 import RowPatent from "./RowPatent.astro";
 import CardBook from "./CardBook.astro";
@@ -299,37 +298,23 @@ const invitedTypeLabels =
     <L tag="h2" class="type-display-lg mb-3" ko={`${site.publications.title.ko} (${publications.length})`} en={`${site.publications.title.en} (${publications.length})`} />
     <L tag="p" class="type-body text-base-content/70 mb-6" ko={site.publications.intro.ko} en={site.publications.intro.en} />
 
-    <div class="js-viewgroup" data-view="grid" data-viewkey="pub">
-      <ViewToggle />
-      <div class="view-grid">
-        <p class="type-caption font-semibold text-base-content/60 tracking-wide mb-3">
-          <span data-only="ko">{site.publications.groupSci.ko}</span>
-          <span data-only="en">{site.publications.groupSci.en}</span>
-        </p>
-        <div class="flex gap-2.5 sm:gap-4 overflow-x-auto snap-x -mx-2 px-2 pt-2 -mt-2 pb-4">
-          {sciPubs.map((p) => (
-            <div class="w-[72vw] sm:w-[300px] lg:w-[320px] shrink-0 snap-start grid">
-              <CardPaper paper={p} />
-            </div>
-          ))}
+    <div class="js-cardsgroup" data-cards="on" data-cardskey="pub">
+      <div class="flex justify-end mb-4">
+        <div class="view-toggle cards-toggle" role="group" aria-label="카드 표시 / Show cards">
+          <button type="button" class="active" aria-pressed="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            <span data-only="ko">카드</span><span data-only="en">Cards</span>
+          </button>
         </div>
-        {kciPubs.length > 0 && (
-          <>
-            <p class="type-caption font-semibold text-base-content/60 tracking-wide mb-3 mt-8 pt-6 border-t border-base-300">
-              <span data-only="ko">{site.publications.groupKci.ko}</span>
-              <span data-only="en">{site.publications.groupKci.en}</span>
-            </p>
-            <div class="flex gap-2.5 sm:gap-4 overflow-x-auto snap-x -mx-2 px-2 pt-2 -mt-2 pb-4">
-              {kciPubs.map((p) => (
-                <div class="w-[72vw] sm:w-[300px] lg:w-[320px] shrink-0 snap-start grid">
-                  <CardPaper paper={p} />
-                </div>
-              ))}
-            </div>
-          </>
-        )}
       </div>
-      <div class="view-list">
+      <div class="cards-row flex gap-2.5 sm:gap-4 overflow-x-auto snap-x -mx-2 px-2 pt-2 -mt-2 pb-4 mb-6">
+        {sortedPublications.map((p) => (
+          <div class="w-[72vw] sm:w-[300px] lg:w-[320px] shrink-0 snap-start grid">
+            <CardPaper paper={p} />
+          </div>
+        ))}
+      </div>
+      <div>
         <p class="type-caption font-semibold text-base-content/60 tracking-wide mb-2">
           <span data-only="ko">{site.publications.groupSci.ko}</span>
           <span data-only="en">{site.publications.groupSci.en}</span>
@@ -762,27 +747,23 @@ const invitedTypeLabels =
     </div>
   </section>
 
-  <!-- ───────── 카드 ⇄ 목록 보기 전환 (범용: .js-viewgroup) ───────── -->
+  <!-- ───────── 카드 행 켜기/끄기 (범용: .js-cardsgroup — 목록은 항상 표시) ───────── -->
   <script is:inline>
     (function () {
-      document.querySelectorAll('.js-viewgroup').forEach((grp) => {
-        const key = 'view-' + (grp.dataset.viewkey || 'x');
-        const toggleEl = grp.querySelector('.view-toggle');
-        const btns = grp.querySelectorAll('.view-toggle button');
-        if (!toggleEl || !btns.length) return;
-        function setView(v) {
-          grp.dataset.view = v;
-          btns.forEach((b) => {
-            const on = b.dataset.view === v;
-            b.classList.toggle('active', on);
-            b.setAttribute('aria-pressed', String(on));
-          });
+      document.querySelectorAll('.js-cardsgroup').forEach((grp) => {
+        const key = 'cards-' + (grp.dataset.cardskey || 'x');
+        const btn = grp.querySelector('.cards-toggle button');
+        if (!btn) return;
+        function setCards(v) {
+          grp.dataset.cards = v;
+          const on = v === 'on';
+          btn.classList.toggle('active', on);
+          btn.setAttribute('aria-pressed', String(on));
           try { localStorage.setItem(key, v); } catch (e) {}
         }
         // 모바일: 토글이 접기 헤더 안에 있어도 클릭이 접기로 전파되지 않게 차단
-        toggleEl.addEventListener('click', (e) => e.stopPropagation());
-        btns.forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); setView(b.dataset.view); }));
-        try { const s = localStorage.getItem(key); if (s === 'list' || s === 'grid') setView(s); } catch (e) {}
+        btn.addEventListener('click', (e) => { e.stopPropagation(); setCards(grp.dataset.cards === 'on' ? 'off' : 'on'); });
+        try { const s = localStorage.getItem(key); if (s === 'on' || s === 'off') setCards(s); } catch (e) {}
       });
     })();
   </script>
