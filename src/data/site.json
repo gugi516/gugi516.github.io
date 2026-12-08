@@ -53,7 +53,8 @@
       { "ko": "쇠퇴도시", "en": "Shrinking cities" },
       { "ko": "기후젠트리피케이션", "en": "Climate gentrification" },
       { "ko": "기후이동", "en": "Climate mobility" },
-      { "ko": "기후고립", "en": "Climate-trapped populations" }
+      { "ko": "기후고립", "en": "Climate-trapped populations" },
+      { "ko": "복합도시위기", "en": "Compound urban crises" }
     ],
     "affiliation": {
       "ko": "서울대학교 공학박사 · 스마트시티 글로벌 융합 BK21 연수연구원 · 강사",
@@ -72,8 +73,8 @@
     },
     "interestsLabel": { "ko": "연구 관심분야", "en": "Research interests" },
     "interests": {
-      "ko": ["도시미기후", "도시설계", "쇠퇴도시", "기후젠트리피케이션", "기후이동", "기후고립"],
-      "en": ["Urban microclimate", "Urban design", "Shrinking cities", "Climate gentrification", "Climate mobility", "Climate-trapped populations"]
+      "ko": ["도시미기후", "도시설계", "쇠퇴도시", "기후젠트리피케이션", "기후이동", "기후고립", "복합도시위기"],
+      "en": ["Urban microclimate", "Urban design", "Shrinking cities", "Climate gentrification", "Climate mobility", "Climate-trapped populations", "Compound urban crises"]
     },
     "stats": [
       { "label": { "ko": "SCIE 논문", "en": "SCIE Papers" }, "value": "{pubSci}", "unit": { "ko": "편", "en": "papers" } },

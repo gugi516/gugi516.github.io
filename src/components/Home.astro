@@ -39,6 +39,13 @@ const kciPubs = sortedPublications.filter((p) => !isIntl(p));
 // 롤링 카드 순서 — 그룹 구분 없이 출판일 최신순 (아래 목록은 국제→KCI 그룹 정렬 유지)
 const cardPublications = [...publications].sort((a, b) =>
   pubDateKey(b).localeCompare(pubDateKey(a)));
+// 그룹 헤더 옆 편수 요약 — 주저자 = role 에 first/corresponding 포함(1저자·교신), 나머지 공저
+const pubCount = (arr: typeof publications) => {
+  const lead = arr.filter((p) => /first|corresponding/.test(p.role)).length;
+  return { n: arr.length, lead, co: arr.length - lead };
+};
+const sciCnt = pubCount(sciPubs);
+const kciCnt = pubCount(kciPubs);
 
 // Manuscripts under review — status 로 두 그룹 분리.
 //   status.en 에 'preparation' 이 들어가면 '작성 중', 그 밖의 status 는 전부 '심사·수정 중'.
@@ -318,16 +325,24 @@ const invitedTypeLabels =
         ))}
       </div>
       <div>
-        <p class="type-caption font-semibold text-base-content/60 tracking-wide mb-2">
-          <span data-only="ko">{site.publications.groupSci.ko}</span>
-          <span data-only="en">{site.publications.groupSci.en}</span>
+        <p class="type-body font-bold text-base-content/85 tracking-wide mb-2">
+          <span data-only="ko">{site.publications.groupSci.ko}
+            <span class="type-body-sm font-normal text-base-content/55 ml-1.5">{sciCnt.n}편 (주저자 {sciCnt.lead}편, 공저 {sciCnt.co}편)</span>
+          </span>
+          <span data-only="en">{site.publications.groupSci.en}
+            <span class="type-body-sm font-normal text-base-content/55 ml-1.5">{sciCnt.n} papers (lead {sciCnt.lead}, co-authored {sciCnt.co})</span>
+          </span>
         </p>
         {sciPubs.map((p) => <RowPaper paper={p} />)}
         {kciPubs.length > 0 && (
           <>
-            <p class="type-caption font-semibold text-base-content/60 tracking-wide mb-2 mt-6 pt-5 border-t border-base-300">
-              <span data-only="ko">{site.publications.groupKci.ko}</span>
-              <span data-only="en">{site.publications.groupKci.en}</span>
+            <p class="type-body font-bold text-base-content/85 tracking-wide mb-2 mt-6 pt-5 border-t border-base-300">
+              <span data-only="ko">{site.publications.groupKci.ko}
+                <span class="type-body-sm font-normal text-base-content/55 ml-1.5">{kciCnt.n}편 (주저자 {kciCnt.lead}편, 공저 {kciCnt.co}편)</span>
+              </span>
+              <span data-only="en">{site.publications.groupKci.en}
+                <span class="type-body-sm font-normal text-base-content/55 ml-1.5">{kciCnt.n} papers (lead {kciCnt.lead}, co-authored {kciCnt.co})</span>
+              </span>
             </p>
             {kciPubs.map((p) => <RowPaper paper={p} />)}
           </>
