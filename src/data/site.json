@@ -153,23 +153,23 @@
       },
       {
         "id": 8,
-        "date": "",
+        "date": "2026/12/31",
         "year": 2026,
         "role": "corresponding",
-        "journal": "(Accepted, in press)",
-        "index": "",
+        "journal": "Journal of the Korean Institute of Landscape Architecture",
+        "index": "KCI",
         "if": "",
         "quartile": "",
-        "doi": "",
+        "doi": "10.9715/KILA.2026.54.6.071",
         "cover": "",
         "pdf":   "",
         "funding": { "ko": "사사: 한국연구재단 (RS-2024-00461971)", "en": "Funding: National Research Foundation of Korea (RS-2024-00461971)" },
-        "authors": ["Lee, S.", "Jang, G."],
-        "journalKo": "게재 확정 (출판 예정)",
+        "authors": ["Seunghyeon Lee", "Gukhwa Jang"],
+        "journalKo": "한국조경학회지",
         "authorsKo": ["이승현", "장국화"],
         "title": {
-          "ko": "국내 조경 분야 종사자의 생성형 AI 활용 실태 연구: 과업 단위 활용과 직무군에 따른 차이를 중심으로",
-          "en": "Generative AI Use among Landscape Architecture Professionals in South Korea: Task-Level Adoption and Differences across Job Groups"
+          "ko": "국내 조경 분야 구성원의 생성형 AI 활용 실태 연구 - 과업 단위 활용과 직무군에 따른 차이를 중심으로 -",
+          "en": "A Study on Generative AI Use among the Landscape Architecture Community in South Korea - Focusing on Task-Level Use and Job-Group Differences -"
         }
       },
       {

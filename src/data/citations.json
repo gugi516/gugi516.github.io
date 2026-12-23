@@ -30,5 +30,9 @@
   "10.17208/jkpa.2026.11.61.6.143": {
     "apa": "Jang, G. (2026). An Exploratory Study on The Potential for Climate Gentrification in Korea: Focusing on Residential Preference, Perceived Housing Price Impacts, and Migration Intention. Journal of Korea Planning Association, 61(6), 143–154. https://doi.org/10.17208/jkpa.2026.11.61.6.143",
     "bibtex": "@article{jang2026_kgent,\n  author  = {Jang, Gukhwa},\n  title   = {An Exploratory Study on The Potential for Climate Gentrification in Korea: Focusing on Residential Preference, Perceived Housing Price Impacts, and Migration Intention},\n  journal = {Journal of Korea Planning Association},\n  volume  = {61},\n  number  = {6},\n  pages   = {143–154},\n  year    = {2026},\n  month   = {nov},\n  doi     = {10.17208/jkpa.2026.11.61.6.143}\n}"
+  },
+  "10.9715/kila.2026.54.6.071": {
+    "apa": "Lee, S., & Jang, G. (2026). A Study on Generative AI Use among the Landscape Architecture Community in South Korea: Focusing on Task-Level Use and Job-Group Differences. Journal of the Korean Institute of Landscape Architecture, 54(6), 71–89. https://doi.org/10.9715/KILA.2026.54.6.071",
+    "bibtex": "@article{lee2026_kila,\n  author  = {Lee, Seunghyeon and Jang, Gukhwa},\n  title   = {A Study on Generative AI Use among the Landscape Architecture Community in South Korea - Focusing on Task-Level Use and Job-Group Differences -},\n  journal = {Journal of the Korean Institute of Landscape Architecture},\n  volume  = {54},\n  number  = {6},\n  pages   = {71-89},\n  year    = {2026},\n  month   = {dec},\n  doi     = {10.9715/KILA.2026.54.6.071}\n}"
   }
 }

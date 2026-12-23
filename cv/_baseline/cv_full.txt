@@ -23,11 +23,11 @@ APA 7th.  Name in bold = author; † = first author.  Impact Factor / quartile s
 3. Jang, G.†, Kim, S., & Lee, J. S. (2022). Planning scenarios and microclimatic effects: The case of high-density riverside residential districts in Seoul, South Korea. Building and Environment, 223, 109517. https://doi.org/10.1016/j.buildenv.2022.109517  · SCIE
 4. Jang, G.†, & Kim, S. (2021). Are decline-oriented strategies thermally sustainable in shrinking cities?. Urban Climate, 39, 100924. https://doi.org/10.1016/j.uclim.2021.100924  · SCIE
 5. Jang, G.†, & Kim, S. (2019). INVESTIGATING THE EFFECT OF A RAISED CYCLE TRACK, PHYSICAL SEPARATION, LAND USE AND NUMBER OF PEDESTRIAN ON CYCLISTS’ GAZE BEHAVIOR. JOURNAL OF ARCHITECTURE AND URBANISM, 43(1), 112–122. https://doi.org/10.3846/jau.2019.3786  · ESCI / Scopus
-6. 장국화† (2026). 한국의 기후 젠트리피케이션 발생 가능성에 대한 탐색적 연구: 거주지 선호, 부동산 가격 영향 인식, 이주의향을 중심으로. 국토계획 (대한국토·도시계획학회지), 61(6), 143–154. https://doi.org/10.17208/jkpa.2026.11.61.6.143  · KCI
-7. 이승현·장국화·송영근·길승호 (2026). 동일 시공간 조건에서의 저층·고층 주거지 LST 산출 방법 비교 - 위성영상, 시뮬레이션, UAV를 중심으로 -. 한국환경복원기술학회지, 29(2), 41–59. https://doi.org/10.13087/kosert.2026.29.2.41  · KCI
-8. Choi, J., Jang, G., & Kim, D. (2026). Exploring the Changes in the Street Environment under Climate Gentrification. (Accepted, in press).
-9. Kang, S., Jang, G., & Kim, D. (2026). 산업단지 열환경 분석을 위한 산업특화형 지역기후구역(ILCZ) 정의와 유형화. (Accepted, in press).
-10. 이승현·장국화 (2026). 국내 조경 분야 종사자의 생성형 AI 활용 실태 연구: 과업 단위 활용과 직무군에 따른 차이를 중심으로. 게재 확정 (출판 예정).
+6. 이승현·장국화 (2026). 국내 조경 분야 구성원의 생성형 AI 활용 실태 연구 - 과업 단위 활용과 직무군에 따른 차이를 중심으로 -. 한국조경학회지, 54(6), 71–89. https://doi.org/10.9715/KILA.2026.54.6.071  · KCI
+7. 장국화† (2026). 한국의 기후 젠트리피케이션 발생 가능성에 대한 탐색적 연구: 거주지 선호, 부동산 가격 영향 인식, 이주의향을 중심으로. 국토계획 (대한국토·도시계획학회지), 61(6), 143–154. https://doi.org/10.17208/jkpa.2026.11.61.6.143  · KCI
+8. 이승현·장국화·송영근·길승호 (2026). 동일 시공간 조건에서의 저층·고층 주거지 LST 산출 방법 비교 - 위성영상, 시뮬레이션, UAV를 중심으로 -. 한국환경복원기술학회지, 29(2), 41–59. https://doi.org/10.13087/kosert.2026.29.2.41  · KCI
+9. Choi, J., Jang, G., & Kim, D. (2026). Exploring the Changes in the Street Environment under Climate Gentrification. (Accepted, in press).
+10. Kang, S., Jang, G., & Kim, D. (2026). 산업단지 열환경 분석을 위한 산업특화형 지역기후구역(ILCZ) 정의와 유형화. (Accepted, in press).
 11. 장국화†·김다현 (2025). 기후 젠트리피케이션: 이론, 측정, 동인의 체계적 문헌고찰. 국토계획 (대한국토·도시계획학회지), 60(7), 80–91. https://doi.org/10.17208/jkpa.2025.12.60.7.80  · KCI
 Manuscripts Under Review
 APA 7th.  Name in bold = author; † = first author.  (12 manuscripts; first-author listed first)
