@@ -94,7 +94,15 @@ python _cv_baseline.py --save          → 승인된 변경이면 기준선 갱�
 ```
 PDF 는 **반드시 `powershell -File make_pdf.ps1 -Publish`** (LibreOffice headless) 로 만든다 — 최신 `Jang_Gukhwa_CV_v*.docx` 를 변환하고 `public/cv/Jang_Gukhwa_CV.pdf` 까지 복사한다.
 
-**2026-12-24 부터 사이트 CV 버튼은 이 PDF 가 아니라 구글 문서를 가리킨다** - site.json `contact.cvFullUrl` 이 `https://docs.google.com/document/d/1d_Nv1sfxEQi3BVhkLJsRHbMixWIFfNJ4/export?format=pdf` (사용자 결정, 수정 즉시 반영형). 방문자용 CV 를 갱신하려면 그 구글 문서를 직접 고친다. 위 파이프라인과 `public/cv/Jang_Gukhwa_CV.pdf` 는 로컬 백업으로 유지하지만, 갱신해도 사이트 버튼에는 반영되지 않는다.
+**2026-12-24 부터 CV 정본은 이 repo 가 아니라 `D:\my_research\02.projects\04.cv_website\files\Jang_Gukhwa_CV_261224.docx` 다** (사용자가 Word 로 직접 수정한다. 위 `build_cv.py` 파이프라인은 더 이상 방문자 CV 를 만들지 않는다).
+방문자 CV 갱신 절차는 세 줄이다.
+```
+& "C:\Program Files\LibreOffice\program\soffice.exe" --headless --convert-to pdf --outdir <임시폴더> "D:\my_research\02.projects\04.cv_website\files\Jang_Gukhwa_CV_261224.docx"
+Copy-Item <임시폴더>\Jang_Gukhwa_CV_261224.pdf public\cv\Jang_Gukhwa_CV.pdf -Force
+git add public/cv/Jang_Gukhwa_CV.pdf && git commit && git push
+```
+사이트 버튼 3곳(히어로·Contact 카드·사이드바)은 site.json `contact.cvFullUrl` = `/cv/Jang_Gukhwa_CV.pdf` 로컬 서빙이다 (파일명은 URL 안정성 때문에 고정. 정본 docx 이름이 바뀌어도 PDF 이름은 그대로 둔다).
+같은 날 잠깐 썼던 구글 문서 export 링크는 폐기했다 - 문서 자체는 Drive 에 남아 있으나 사이트와 무관하다.
 **Word 내보내기·docx2pdf·Word COM 금지.** Word 는 Cambria 를 서브셋 여러 개로 쪼개고 일부를 임베드하지 않아 뷰어에서 자간이 깨진다
 (2026-06-06 진단, 2026-09-15 재발 — 그때 `make_pdf.ps1` 을 old/ 로 치우고 docx2pdf 를 쓴 것이 원인). `make_pdf.ps1` 은 old/ 로 옮기지 말 것.
 
@@ -220,9 +228,11 @@ Work.CV 소속(EN)          = CV 표기      " — Virginia Tech (PI: Prof. Jaey
   시트명이 바뀐 것인지 확인한다.
 - **short CV 는 은퇴했다.** `build_cv_short.py` 와 산출물(`Lee_Seunghyeon_CV_short.docx/.pdf`)은
   `cv/old/` 로 옮겼고, `_cv_baseline.py` 의 검증 대상에서도 제외했다. 이제 CV 는 full 한 종류다.
-- **`cv/Jang_Gukhwa_CV_v1.docx` 와 `public/cv/Jang_Gukhwa_CV.pdf`** 는
-  같은 CV 의 다른 이름이다. 단 2026-12-24 부터 **사이트 버튼은 둘 다 아닌 구글 문서**("CV 재생성" 절 참고)를
-  가리키므로, 이 두 파일을 갱신해도 방문자가 받는 CV 는 바뀌지 않는다. 방문자 CV 갱신 = 구글 문서 수정.
+- **`cv/` 폴더의 옛 파이프라인 산출물(`Jang_Gukhwa_CV_v1.docx`, `application_info.xlsx`)은
+  더 이상 방문자 CV 를 만들지 않는다.** 2026-12-24 부터 정본은 my_research 쪽
+  `files\Jang_Gukhwa_CV_261224.docx` 이고, `public/cv/Jang_Gukhwa_CV.pdf` 는 그것을 LibreOffice 로
+  변환한 결과다("CV 재생성" 절 참고). `cv/` 쪽 docx·xlsx 를 아무리 고쳐도 방문자가 받는 CV 는 안 바뀐다.
+  단 `application_info.xlsx` 는 여전히 site.json 의 원천 시트이므로(웹 목록·논문 데이터) 지우지 말 것.
 - **Windows cp949 콘솔에서 `_sync_site.py`·`_check_sync.py` 출력이 `UnicodeEncodeError` 로
   죽을 수 있다** (em-dash 등 출력 시). `PYTHONIOENCODING=utf-8` 을 주고 실행한다. (2026-10-13 실측)
 - **`make_pdf.ps1` 은 `powershell -File` 단독 호출이 ExecutionPolicy 에 막힌다** (`UnauthorizedAccess`).

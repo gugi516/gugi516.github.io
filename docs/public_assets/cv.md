@@ -3,21 +3,32 @@
 > 이 문서는 `public/cv/` 폴더 설명서다. public/ 아래 파일은 전부 URL 로 공개되므로
 > 문서(README)는 여기 docs/public_assets/ 에 둔다 (2026-10-21 이동).
 
-Contact 섹션의 "CV (PDF)" 다운로드 버튼이 가리키던 파일을 여기에 둡니다.
+Contact 섹션의 "CV (PDF)" 다운로드 버튼이 가리키는 파일을 여기에 둡니다.
 
-> **2026-12-24 부터 CV 버튼(히어로·Contact·사이드바)은 이 폴더의 PDF 가 아니라
-> 구글 문서의 PDF 내보내기 링크를 가리킵니다** (site.json `contact.cvFullUrl`,
-> 문서 수정 즉시 방문자 PDF 에 반영). 이 폴더의 `Jang_Gukhwa_CV.pdf` 는 사이트에서
-> 참조되지 않는 로컬 백업입니다. 아래 사용법은 로컬 PDF 서빙으로 되돌릴 때만 유효합니다.
+> **CV 정본(2026-12-24~)은 이 repo 가 아니라
+> `D:\my_research\02.projects\04.cv_website\files\Jang_Gukhwa_CV_261224.docx` 입니다.**
+> 사용자가 그 docx 를 Word 로 직접 수정합니다. 이 폴더의 `Jang_Gukhwa_CV.pdf` 는
+> 그 docx 를 LibreOffice 로 변환한 결과이고, 사이트 버튼 3곳(히어로·Contact 카드·사이드바)이
+> 이 PDF 를 그대로 서빙합니다 (site.json `contact.cvFullUrl` = `/cv/Jang_Gukhwa_CV.pdf`).
+> 같은 날 잠깐 썼던 구글 문서 export 링크는 폐기했습니다. `cv/build_cv.py` 파이프라인이 만드는
+> `cv/Jang_Gukhwa_CV_v1.docx` 도 더 이상 방문자 CV 와 무관합니다.
 
-## 사용법 (구버전 - 로컬 PDF 서빙 시)
+## 갱신 절차
 
-1. CV PDF 는 `cv/make_pdf.ps1 -Publish` 가 생성·복사합니다 (LibreOffice 변환).
-   `powershell -NoProfile -ExecutionPolicy Bypass -File cv\make_pdf.ps1 -Publish`
-2. 파일명은 **`Jang_Gukhwa_CV.pdf`** 로 이 폴더(`public/cv/`)에 들어갑니다.
-   - site.json `contact.cvFullUrl` 이 `/cv/Jang_Gukhwa_CV.pdf` 를 가리킵니다.
-   - 다른 파일명을 쓰려면 site.json 의 `cvFullUrl` 도 같이 바꾸세요.
-3. `git add . && git commit -m "add: CV PDF" && git push`
+정본 docx 를 고친 뒤, repo 루트에서 PowerShell 로:
+
+```powershell
+& "C:\Program Files\LibreOffice\program\soffice.exe" --headless --convert-to pdf --outdir $env:TEMP "D:\my_research\02.projects\04.cv_website\files\Jang_Gukhwa_CV_261224.docx"
+Copy-Item "$env:TEMP\Jang_Gukhwa_CV_261224.pdf" public\cv\Jang_Gukhwa_CV.pdf -Force
+git add public/cv/Jang_Gukhwa_CV.pdf
+git commit -m "update: public/cv CV PDF 갱신"
+git push
+```
+
+- **Word 내보내기·docx2pdf·Word COM 금지.** Cambria 서브셋 일부가 임베드되지 않아 자간이 깨집니다.
+  반드시 LibreOffice headless 로 변환합니다.
+- 파일명은 **`Jang_Gukhwa_CV.pdf`** 로 고정합니다 (URL 안정성). 정본 docx 이름이 바뀌어도
+  이 PDF 이름은 그대로 두세요. 바꾸려면 site.json 의 `cvFullUrl` 도 같이 바꿔야 합니다.
 
 ## 동작
 

@@ -159,7 +159,7 @@ const invitedTypeLabels =
             <span data-only="ko">{hero.ctaSecondary.ko}</span>
             <span data-only="en">{hero.ctaSecondary.en}</span>
           </a>
-          <a href={contact.cvFullUrl} target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-primary gap-2">
+          <a href={contact.cvFullUrl} download class="btn btn-outline btn-primary gap-2">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
             <span data-only="ko">CV 다운로드</span><span data-only="en">Download CV</span>
           </a>
@@ -751,7 +751,7 @@ const invitedTypeLabels =
         )}
 
         <!-- CV download — full CV (PDF) -->
-        <a href={contact.cvFullUrl} target="_blank" rel="noopener noreferrer" class="group flex items-center gap-3 p-4 rounded-2xl bg-white/8 hover:bg-white/14 border border-white/15 hover:border-white/35 hover:-translate-y-px transition-all duration-300">
+        <a href={contact.cvFullUrl} download class="group flex items-center gap-3 p-4 rounded-2xl bg-white/8 hover:bg-white/14 border border-white/15 hover:border-white/35 hover:-translate-y-px transition-all duration-300">
           <div class="contact-icon-wrap shrink-0 w-10 h-10 rounded-xl bg-white/12 flex items-center justify-center">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
