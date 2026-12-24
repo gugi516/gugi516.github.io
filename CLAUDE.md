@@ -93,6 +93,8 @@ python _cv_baseline.py --check         → 의도한 줄만 바뀌었는지 확�
 python _cv_baseline.py --save          → 승인된 변경이면 기준선 갱신
 ```
 PDF 는 **반드시 `powershell -File make_pdf.ps1 -Publish`** (LibreOffice headless) 로 만든다 — 최신 `Jang_Gukhwa_CV_v*.docx` 를 변환하고 `public/cv/Jang_Gukhwa_CV.pdf` 까지 복사한다.
+
+**2026-12-24 부터 사이트 CV 버튼은 이 PDF 가 아니라 구글 문서를 가리킨다** - site.json `contact.cvFullUrl` 이 `https://docs.google.com/document/d/1d_Nv1sfxEQi3BVhkLJsRHbMixWIFfNJ4/export?format=pdf` (사용자 결정, 수정 즉시 반영형). 방문자용 CV 를 갱신하려면 그 구글 문서를 직접 고친다. 위 파이프라인과 `public/cv/Jang_Gukhwa_CV.pdf` 는 로컬 백업으로 유지하지만, 갱신해도 사이트 버튼에는 반영되지 않는다.
 **Word 내보내기·docx2pdf·Word COM 금지.** Word 는 Cambria 를 서브셋 여러 개로 쪼개고 일부를 임베드하지 않아 뷰어에서 자간이 깨진다
 (2026-06-06 진단, 2026-09-15 재발 — 그때 `make_pdf.ps1` 을 old/ 로 치우고 docx2pdf 를 쓴 것이 원인). `make_pdf.ps1` 은 old/ 로 옮기지 말 것.
 
@@ -219,7 +221,8 @@ Work.CV 소속(EN)          = CV 표기      " — Virginia Tech (PI: Prof. Jaey
 - **short CV 는 은퇴했다.** `build_cv_short.py` 와 산출물(`Lee_Seunghyeon_CV_short.docx/.pdf`)은
   `cv/old/` 로 옮겼고, `_cv_baseline.py` 의 검증 대상에서도 제외했다. 이제 CV 는 full 한 종류다.
 - **`cv/Jang_Gukhwa_CV_v1.docx` 와 `public/cv/Jang_Gukhwa_CV.pdf`** 는
-  같은 CV 의 다른 이름이다. CV 를 갱신하면 두 곳 다 바꿔야 사이트가 구버전을 안 보여준다.
+  같은 CV 의 다른 이름이다. 단 2026-12-24 부터 **사이트 버튼은 둘 다 아닌 구글 문서**("CV 재생성" 절 참고)를
+  가리키므로, 이 두 파일을 갱신해도 방문자가 받는 CV 는 바뀌지 않는다. 방문자 CV 갱신 = 구글 문서 수정.
 - **Windows cp949 콘솔에서 `_sync_site.py`·`_check_sync.py` 출력이 `UnicodeEncodeError` 로
   죽을 수 있다** (em-dash 등 출력 시). `PYTHONIOENCODING=utf-8` 을 주고 실행한다. (2026-10-13 실측)
 - **`make_pdf.ps1` 은 `powershell -File` 단독 호출이 ExecutionPolicy 에 막힌다** (`UnauthorizedAccess`).

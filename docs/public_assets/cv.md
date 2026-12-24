@@ -3,9 +3,14 @@
 > 이 문서는 `public/cv/` 폴더 설명서다. public/ 아래 파일은 전부 URL 로 공개되므로
 > 문서(README)는 여기 docs/public_assets/ 에 둔다 (2026-10-21 이동).
 
-Contact 섹션의 "CV (PDF)" 다운로드 버튼이 가리키는 파일을 여기에 둡니다.
+Contact 섹션의 "CV (PDF)" 다운로드 버튼이 가리키던 파일을 여기에 둡니다.
 
-## 사용법
+> **2026-12-24 부터 CV 버튼(히어로·Contact·사이드바)은 이 폴더의 PDF 가 아니라
+> 구글 문서의 PDF 내보내기 링크를 가리킵니다** (site.json `contact.cvFullUrl`,
+> 문서 수정 즉시 방문자 PDF 에 반영). 이 폴더의 `Jang_Gukhwa_CV.pdf` 는 사이트에서
+> 참조되지 않는 로컬 백업입니다. 아래 사용법은 로컬 PDF 서빙으로 되돌릴 때만 유효합니다.
+
+## 사용법 (구버전 - 로컬 PDF 서빙 시)
 
 1. CV PDF 는 `cv/make_pdf.ps1 -Publish` 가 생성·복사합니다 (LibreOffice 변환).
    `powershell -NoProfile -ExecutionPolicy Bypass -File cv\make_pdf.ps1 -Publish`
