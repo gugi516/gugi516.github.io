@@ -7,8 +7,8 @@
     "invitedYears": "2024 — 2025"
   },
   "analytics": {
-    "_help": "Google Analytics 4 측정 ID(G-XXXXXXXXXX). 비어 있으면 태그를 렌더하지 않는다. 방문자 조회는 scripts/seo/seo_report.py --engine ga4.",
-    "gtagId": "G-V0TLFN64MG"
+    "_help": "Google Analytics 4 측정 ID(G-XXXXXXXXXX). 비어 있으면 태그를 렌더하지 않는다. 구 값 G-V0TLFN64MG 는 원주인(shleeclay) 속성이라 2026-12-24 비움 - 본인 속성 발급 후 교체. (_help 가 가리키던 scripts/seo/seo_report.py 는 인수되지 않아 없음)",
+    "gtagId": ""
   },
 
   "site": {
