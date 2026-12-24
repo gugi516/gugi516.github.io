@@ -317,7 +317,7 @@ const invitedTypeLabels =
           </button>
         </div>
       </div>
-      <div class="cards-row flex gap-2.5 sm:gap-4 overflow-x-auto snap-x -mx-2 px-2 pt-2 -mt-2 pb-4 mb-6">
+      <div class="cards-row js-dragscroll flex gap-2.5 sm:gap-4 overflow-x-auto snap-x -mx-2 px-2 pt-2 -mt-2 pb-4 mb-6">
         {cardPublications.map((p) => (
           <div class="w-[72vw] sm:w-[300px] lg:w-[320px] shrink-0 snap-start grid">
             <CardPaper paper={p} />
@@ -785,6 +785,57 @@ const invitedTypeLabels =
         // 모바일: 토글이 접기 헤더 안에 있어도 클릭이 접기로 전파되지 않게 차단
         btn.addEventListener('click', (e) => { e.stopPropagation(); setCards(grp.dataset.cards === 'on' ? 'off' : 'on'); });
         try { const s = localStorage.getItem(key); if (s === 'on' || s === 'off') setCards(s); } catch (e) {}
+      });
+    })();
+  </script>
+
+  <!-- ───────── 카드 행 마우스 드래그 가로 이동 (.js-dragscroll) ───────── -->
+  <script is:inline>
+    (function () {
+      var THRESHOLD = 6; // px, 이만큼 움직여야 드래그로 보고 클릭을 막는다
+      document.querySelectorAll('.js-dragscroll').forEach(function (row) {
+        var pid = null, startX = 0, startLeft = 0, moved = false;
+
+        function stop(e) {
+          if (pid === null) return;
+          try { row.releasePointerCapture(pid); } catch (err) {}
+          pid = null;
+          row.classList.remove('is-dragging');
+          if (moved) {
+            // 드래그 직후의 click 1회만 삼킨다 (카드 안 링크 오발동 방지)
+            row.addEventListener('click', function swallow(ev) {
+              ev.preventDefault(); ev.stopPropagation();
+              row.removeEventListener('click', swallow, true);
+            }, true);
+            setTimeout(function () { moved = false; }, 0);
+          }
+        }
+
+        row.addEventListener('pointerdown', function (e) {
+          // 터치/펜은 네이티브 스크롤(스와이프)에 맡긴다. 좌클릭만 드래그.
+          if (e.pointerType !== 'mouse' || e.button !== 0) return;
+          pid = e.pointerId;
+          startX = e.clientX;
+          startLeft = row.scrollLeft;
+          moved = false;
+        });
+
+        row.addEventListener('pointermove', function (e) {
+          if (pid === null || e.pointerId !== pid) return;
+          var dx = e.clientX - startX;
+          if (!moved) {
+            if (Math.abs(dx) < THRESHOLD) return;
+            moved = true;
+            row.classList.add('is-dragging');
+            try { row.setPointerCapture(pid); } catch (err) {}
+          }
+          e.preventDefault();
+          row.scrollLeft = startLeft - dx;
+        });
+
+        row.addEventListener('pointerup', stop);
+        row.addEventListener('pointercancel', stop);
+        row.addEventListener('dragstart', function (e) { if (moved) e.preventDefault(); });
       });
     })();
   </script>

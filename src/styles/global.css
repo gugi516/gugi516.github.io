@@ -858,6 +858,19 @@ body, .drawer-content, .drawer-side, aside, .navbar, .btn, .badge {
 /* 게재 논문 카드 on/off — 카드 행만 접고 목록은 항상 표시 */
 .js-cardsgroup[data-cards="off"] .cards-row { display: none; }
 
+/* 카드 행 마우스 드래그 가로 이동 (터치/트랙패드는 네이티브 스크롤 그대로) */
+@media (hover: hover) and (pointer: fine) {
+  .js-dragscroll { cursor: grab; }
+  .js-dragscroll.is-dragging { cursor: grabbing; }
+}
+/* 드래그 중에는 스냅을 끈다: scrollLeft 직접 지정과 스냅이 서로 되돌린다 */
+.js-dragscroll.is-dragging {
+  scroll-snap-type: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.js-dragscroll.is-dragging * { pointer-events: none; }
+
 .view-toggle { display: inline-flex; border: 1px solid rgba(15,27,42,0.15); border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
 .view-toggle button { display: inline-flex; align-items: center; gap: 5px; padding: 5px 12px; font-size: 12.5px; font-weight: 600; color: rgba(15,27,42,0.55); background: transparent; border: 0; cursor: pointer; transition: background .18s, color .18s; }
 .view-toggle button + button { border-left: 1px solid rgba(15,27,42,0.15); }
