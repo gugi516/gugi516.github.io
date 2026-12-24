@@ -427,18 +427,17 @@
     "intro": { "ko": "참여한 국가 R&D · 지자체 연구과제.", "en": "National and municipal research projects." },
     "items": [
       {"id": 13, "period": "2025/06 — 2027/05", "role": {"ko": "연구 책임", "en": "Principal Investigator"}, "institute": {"ko": "서울대학교 산학협력단", "en": "Seoul National University"}, "pi": {"ko": "장국화", "en": "Gukhwa Jang"}, "title": {"ko": "기후 젠트리피케이션: 기후 불평등의 공간화를 통해 바라본 기후불평등과 인권 위기", "en": "Climate Gentrification: Climate Inequality and the Human Rights Crisis"}},
-      {"id": 12, "period": "2025/03 — 2025/11", "role": {"ko": "연구 보조", "en": "Research Assistant"}, "institute": {"ko": "", "en": "Gwangju Regional Office of Meteorology"}, "pi": {"ko": "임 저스틴 희준", "en": "임 저스틴 희준"}, "title": {"ko": "폭염 취약지역 지원을 위한 기상사회경제 융합 폭염정보 개발", "en": "폭염 취약지역 지원을 위한 기상사회경제 융합 폭염정보 개발"}},
+      {"id": 12, "period": "2025/03 — 2025/11", "role": {"ko": "연구 보조", "en": "Research Assistant"}, "institute": {"ko": "서울대학교", "en": "Seoul National University"}, "pi": {"ko": "임 저스틴 희준", "en": "임 저스틴 희준"}, "title": {"ko": "폭염 취약지역 지원을 위한 기상사회경제 융합 폭염정보 개발", "en": "폭염 취약지역 지원을 위한 기상사회경제 융합 폭염정보 개발"}},
       {"id": 11, "period": "2024/09 — 2027/08", "role": {"ko": "연구 책임", "en": "Principal Investigator"}, "institute": {"ko": "서울대학교 산학협력단", "en": "Seoul National University"}, "pi": {"ko": "장국화", "en": "Gukhwa Jang"}, "title": {"ko": "노후 산업단지의 열적 쾌적성 개선을 위한 공간 모델 개발", "en": "Development of a Spatial Model for Improving Thermal Comfort in Aging Industrial Complexes"}},
       {"id": 10, "period": "2023/09 — 2024/08", "role": {"ko": "연구 책임", "en": "Principal Investigator"}, "institute": {"ko": "서울대학교 산학협력단", "en": "Seoul National University"}, "pi": {"ko": "장국화", "en": "Gukhwa Jang"}, "title": {"ko": "쇠퇴도시 내 유휴공터를 활용한 기후 위기 대응형 공간 모델 개발", "en": "Development of climate change response spatial model utilizing vacant lots in shrinking cities"}},
-      {"id": 9, "period": "2021/04 — 2023/02", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "", "en": ""}, "title": {"ko": "디지털트윈 시뮬레이션 기술 기반 스마트시티 통합 설계 솔루션 개발", "en": "디지털트윈 시뮬레이션 기술 기반 스마트시티 통합 설계 솔루션 개발"}},
-      {"id": 8, "period": "2020/03 — 2023/02", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "", "en": ""}, "pi": {"ko": "김세훈", "en": "Saehoon Kim"}, "title": {"ko": "초고령·저출산사회 도시쇠퇴 지역의 완화적 계획 이론 정립과 스마트한 축소 모델 제안", "en": "Palliative planning and shrinking-smart model for declined areas associated with a super-aged, low fertility society"}},
-      {"id": 7, "period": "2020/03 — 2020/07", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "", "en": ""}, "pi": {"ko": "김세훈", "en": "Saehoon Kim"}, "title": {"ko": "Inception Report for Utilizing Korean Support and Partnerships for Green Growth in FCV", "en": "Inception Report for Utilizing Korean Support and Partnerships for Green Growth in FCV"}},
-      {"id": 6, "period": "2019/09 — 2023/02", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "", "en": ""}, "title": {"ko": "BK21 3단계, 4단계 플러스사업", "en": "BK21 3단계, 4단계 플러스사업"}},
-      {"id": 5, "period": "2018/05 — 2018/06", "role": {"ko": "연구 보조", "en": "Research Assistant"}, "institute": {"ko": "", "en": ""}, "title": {"ko": "노인의료복지시설 화재안전 실태조사 및 개선방안 연구", "en": "노인의료복지시설 화재안전 실태조사 및 개선방안 연구"}},
-      {"id": 4, "period": "2016/09 — 2016/12", "role": {"ko": "연구 책임", "en": "Principal Investigator"}, "institute": {"ko": "", "en": ""}, "pi": {"ko": "장국화", "en": "Gukhwa Jang"}, "title": {"ko": "지속가능한 따복공동체 마을공유공간 활성화 방안 연구", "en": "지속가능한 따복공동체 마을공유공간 활성화 방안 연구"}},
-      {"id": 3, "period": "2016/06 — 2016/12", "role": {"ko": "연구 보조", "en": "Research Assistant"}, "institute": {"ko": "", "en": ""}, "title": {"ko": "야외전시장 재배치 및 다목적 컨벤션센터 기본 개념 수립", "en": "야외전시장 재배치 및 다목적 컨벤션센터 기본 개념 수립"}},
-      {"id": 2, "period": "2015/09 — 2015/12", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "", "en": ""}, "title": {"ko": "안산시 고잔1동 오픈스페이스 개선 방안에 관한 연구", "en": "안산시 고잔1동 오픈스페이스 개선 방안에 관한 연구"}},
-      {"id": 1, "period": "2015/07 — 2017/06", "role": {"ko": "연구 보조", "en": "Research Assistant"}, "institute": {"ko": "", "en": ""}, "title": {"ko": "쇠퇴하는 저층주거 에너지 빈공층의 환경개선과 복합용도개발 유도 모델", "en": "쇠퇴하는 저층주거 에너지 빈공층의 환경개선과 복합용도개발 유도 모델"}}
+      {"id": 9, "period": "2021/04 — 2023/02", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "홍익대학교", "en": "Hongik University"}, "pi": {"ko": "이호영", "en": "이호영"}, "title": {"ko": "디지털트윈 시뮬레이션 기술 기반 스마트시티 통합 설계 솔루션 개발", "en": "디지털트윈 시뮬레이션 기술 기반 스마트시티 통합 설계 솔루션 개발"}},
+      {"id": 8, "period": "2020/03 — 2023/02", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "서울대학교", "en": "Seoul National University"}, "pi": {"ko": "김세훈", "en": "Saehoon Kim"}, "title": {"ko": "초고령·저출산사회 도시쇠퇴 지역의 완화적 계획 이론 정립과 스마트한 축소 모델 제안", "en": "Palliative planning and shrinking-smart model for declined areas associated with a super-aged, low fertility society"}},
+      {"id": 7, "period": "2020/03 — 2020/07", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "서울대학교", "en": "Seoul National University"}, "pi": {"ko": "김세훈", "en": "Saehoon Kim"}, "title": {"ko": "Inception Report for Utilizing Korean Support and Partnerships for Green Growth in FCV", "en": "Inception Report for Utilizing Korean Support and Partnerships for Green Growth in FCV"}},
+      {"id": 5, "period": "2018/05 — 2018/06", "role": {"ko": "연구 보조", "en": "Research Assistant"}, "institute": {"ko": "건축공간연구원", "en": "Architecture & Urban Research Institute (AURI)"}, "title": {"ko": "노인의료복지시설 화재안전 실태조사 및 개선방안 연구", "en": "노인의료복지시설 화재안전 실태조사 및 개선방안 연구"}},
+      {"id": 4, "period": "2016/09 — 2016/12", "role": {"ko": "연구 책임", "en": "Principal Investigator"}, "institute": {"ko": "서울대학교", "en": "Seoul National University"}, "pi": {"ko": "장국화", "en": "Gukhwa Jang"}, "title": {"ko": "지속가능한 따복공동체 마을공유공간 활성화 방안 연구", "en": "지속가능한 따복공동체 마을공유공간 활성화 방안 연구"}},
+      {"id": 3, "period": "2016/06 — 2016/12", "role": {"ko": "연구 보조", "en": "Research Assistant"}, "institute": {"ko": "서울대학교", "en": "Seoul National University"}, "pi": {"ko": "김세훈", "en": "Saehoon Kim"}, "title": {"ko": "야외전시장 재배치 및 다목적 컨벤션센터 기본 개념 수립", "en": "야외전시장 재배치 및 다목적 컨벤션센터 기본 개념 수립"}},
+      {"id": 2, "period": "2015/09 — 2015/12", "role": {"ko": "연구 참여", "en": "Researcher"}, "institute": {"ko": "서울대학교", "en": "Seoul National University"}, "title": {"ko": "안산시 고잔1동 오픈스페이스 개선 방안에 관한 연구", "en": "안산시 고잔1동 오픈스페이스 개선 방안에 관한 연구"}},
+      {"id": 1, "period": "2015/07 — 2017/06", "role": {"ko": "연구 보조", "en": "Research Assistant"}, "institute": {"ko": "서울대학교", "en": "Seoul National University"}, "pi": {"ko": "김세훈", "en": "Saehoon Kim"}, "title": {"ko": "쇠퇴하는 저층주거 에너지 빈곤층의 환경개선과 복합용도개발 유도 모델", "en": "쇠퇴하는 저층주거 에너지 빈곤층의 환경개선과 복합용도개발 유도 모델"}}
     ]
   },
 
@@ -457,14 +456,16 @@
   "teaching": {
     "eyebrow": "05 — TEACHING",
     "title": { "ko": "교육 · 강의", "en": "Teaching" },
-    "intro": { "ko": "대학 정규수업·강의 조교·특강·워크숍.", "en": "University courses, teaching assistantships, special lectures, and workshops." },
+    "intro": { "ko": "대학 정규수업·강의 조교·특강·워크숍·시민강좌.", "en": "University courses, teaching assistantships, special lectures, workshops, and public lectures." },
     "_typeLabels": {
       "special":  { "ko": "특강",        "en": "Special lecture" },
       "univ":     { "ko": "대학 강의",   "en": "University lecture" },
-      "online":   { "ko": "온라인 강의", "en": "Online class" }
+      "online":   { "ko": "온라인 강의", "en": "Online class" },
+      "citizen":  { "ko": "시민강의",    "en": "Public lecture" }
     },
     "items": [
       {"date": "2026/03/01", "dateEnd": "2026/08/31", "type": "univ", "students": 0, "url": "", "host": {"ko": "성균관대학교", "en": "Sungkyunkwan University"}, "dept": {"ko": "조경학과", "en": ""}, "credits": 3, "title": {"ko": "도시조경연구방법론 (공동강의)", "en": "Research Methods in Urban Landscape Architecture"}},
+      {"date": "2026/05/01", "dateEnd": "2026/08/31", "type": "citizen", "students": 0, "url": "", "host": {"ko": "서울시민대학", "en": "Lifelong Learning Program, Seoul Metropolitan Government"}, "title": {"ko": "기후위기 시대의 도시 미기후 (10회)", "en": "Urban Microclimate in the Era of Climate Crisis (10 sessions)"}, "desc": {"ko": "서울시 평생학습 시민강좌", "en": "Public lecture series"}},
       {"date": "2025/03/01", "dateEnd": "2025/08/31", "type": "univ", "students": 0, "url": "", "host": {"ko": "서울대학교", "en": "Seoul National University"}, "dept": {"ko": "공과대학", "en": ""}, "credits": 3, "title": {"ko": "스마트시티 산업기술세미나 (기후변화 대응형 스마트 도시계획)", "en": "Smart City Seminar on Industrial Technology (Smart Urban Planning in Response to Climate Change)"}, "desc": {"ko": "QGIS 및 ENVI-met을 활용한 도시 미기후 연구 분석", "en": ""}},
       {"date": "2025/12/01", "dateEnd": "", "type": "special", "students": 0, "url": "", "host": {"ko": "부산대학교", "en": "Pusan National University"}, "title": {"ko": "Microclimate Simulation (ENVI-met)", "en": "Microclimate Simulation (ENVI-met)"}},
       {"date": "2025/06/09", "dateEnd": "", "type": "special", "students": 0, "url": "", "host": {"ko": "부산대학교", "en": "Pusan National University"}, "title": {"ko": "Microclimate Simulation (ENVI-met)", "en": "Microclimate Simulation (ENVI-met)"}},
