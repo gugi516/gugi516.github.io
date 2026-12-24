@@ -63,7 +63,8 @@ export type UnderReviewItem = {
   journal: string;
   status: Bi;
   authors: string[];
-  title: string;
+  title: string;         // 영문 제목 (EN/KO 공용 기본값)
+  titleKo?: string;      // 국문 원본 제목. 있으면 KO 페이지에서 title 대신 표시
   funding?: Bi;          // 지원 과제 사사 (표시용 — site.json 이 정본, 없으면 필드 생략)
 };
 

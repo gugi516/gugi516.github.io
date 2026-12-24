@@ -404,7 +404,9 @@ const invitedTypeLabels =
                     </span>
                   </div>
                   <div class="flex-1 min-w-0">
-                    <p class="type-body text-base-content leading-snug" style="font-weight:480;">{m.title}</p>
+                    <p class="type-body text-base-content leading-snug" style="font-weight:480;">{m.titleKo
+                      ? <><span data-only="ko">{m.titleKo}</span><span data-only="en">{m.title}</span></>
+                      : m.title}</p>
                     <p class="type-body-sm text-base-content/70 mt-0.5">
                       {m.authors.map((a, i) => (
                         <>{i > 0 ? ", " : ""}{isSelfAuthor(a) ? <strong class="font-bold text-primary">{a}</strong> : a}</>

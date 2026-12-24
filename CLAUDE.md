@@ -95,6 +95,7 @@ python _cv_baseline.py --save          → 승인된 변경이면 기준선 갱�
 PDF 는 **반드시 `powershell -File make_pdf.ps1 -Publish`** (LibreOffice headless) 로 만든다 — 최신 `Jang_Gukhwa_CV_v*.docx` 를 변환하고 `public/cv/Jang_Gukhwa_CV.pdf` 까지 복사한다.
 
 **2026-12-24 부터 CV 정본은 이 repo 가 아니라 my_research 쪽 docx 2개다** (사용자가 Word 로 직접 수정한다. 위 `build_cv.py` 파이프라인은 더 이상 방문자 CV 를 만들지 않는다).
+**CV 내용을 바꾸는 모든 작업은 사이트 쪽(site.json + 동기 시트면 xlsx)과 워드 CV docx 를 한 작업 단위로 함께 고친다** (2026-12-24 사용자 지시. docx 가 바뀌면 아래 변환으로 PDF 교체까지. 단 CV 가 구조적으로 싣지 않는 필드 - 과제 PI·특허 권리자·지원사업명 등 - 는 생략이 불일치가 아니다).
 ```
 영문판: D:\my_research\02.projects\04.cv_website\files\Jang_Gukhwa_CV_English.docx
 국문판: D:\my_research\02.projects\04.cv_website\files\Jang_Gukhwa_CV_Korean.docx
