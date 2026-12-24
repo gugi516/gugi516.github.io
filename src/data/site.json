@@ -548,6 +548,7 @@
     "researchGateUrl":"",
     "kakaoUrl":       "",
     "githubUrl":      "",
-    "cvFullUrl":       "/cv/Jang_Gukhwa_CV.pdf"
+    "_cvHelp": "CV PDF 링크. 구글 문서의 PDF 내보내기 주소를 쓰면 문서를 고치는 즉시 방문자가 받는 PDF에 반영된다. 로컬 사본(/cv/Jang_Gukhwa_CV.pdf)은 백업으로 남겨 둔다.",
+    "cvFullUrl":       "https://docs.google.com/document/d/1d_Nv1sfxEQi3BVhkLJsRHbMixWIFfNJ4/export?format=pdf"
   }
 }
