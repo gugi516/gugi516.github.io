@@ -1,6 +1,9 @@
 ---
 import site from "../data/site.json";
 const c = site.contact;
+// 사이드바도 라우트 언어를 받는다 (SideBar.astro 가 lang 을 넘긴다).
+// 국문('/')에서는 CV 아이콘 2개(국문·영문), 영문('/en')에서는 영문 1개만.
+const { lang = "ko" } = Astro.props as { lang?: "ko" | "en" };
 ---
 
 <div class="block sticky pointer-events-none bottom-10 bg-base-200 justify-center h-12 [mask-image:linear-gradient(transparent,#000000)]"></div>
@@ -42,15 +45,36 @@ const c = site.contact;
     </a>
   )}
 
-  <!-- CV download (PDF) -->
-  {c.cvFullUrl && (
-    <a href={c.cvFullUrl} download class="icon-btn" aria-label="Download CV (PDF)" title="Download CV (PDF)">
-      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- CV download (PDF) — 국문 페이지는 국문·영문 2개, 영문 페이지는 영문 1개 -->
+  {lang === "ko" && c.cvKoUrl && (
+    <a href={c.cvKoUrl} download class="icon-btn icon-btn-cv" aria-label={c.cvLabelKo.ko} title={`${c.cvLabelKo.ko} (PDF)`}>
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
         <polyline points="7 10 12 15 17 10"></polyline>
         <line x1="12" y1="15" x2="12" y2="3"></line>
       </svg>
+      <span class="cv-tag">KO</span>
     </a>
+  )}
+  {c.cvFullUrl && (
+    lang === "ko" ? (
+      <a href={c.cvFullUrl} download class="icon-btn icon-btn-cv" aria-label={c.cvLabelEn.ko} title={`${c.cvLabelEn.ko} (PDF)`}>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        <span class="cv-tag">EN</span>
+      </a>
+    ) : (
+      <a href={c.cvFullUrl} download class="icon-btn" aria-label="Download CV (PDF)" title="Download CV (PDF)">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+      </a>
+    )
   )}
 
   <!-- Divider -->
@@ -113,5 +137,18 @@ const c = site.contact;
   }
   .theme-toggle-btn {
     color: hsl(var(--bc) / 0.7);
+  }
+  /* CV 아이콘 2개(국문/영문)를 좁은 사이드바에 넣기 위한 최소 변형 — 아이콘 위, 태그 아래 */
+  .icon-btn-cv {
+    flex-direction: column;
+    gap: 1px;
+    width: 32px;
+  }
+  .icon-btn-cv .cv-tag {
+    font-size: 8px;
+    line-height: 1;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+    opacity: 0.85;
   }
 </style>

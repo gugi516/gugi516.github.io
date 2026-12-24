@@ -548,6 +548,10 @@
     "researchGateUrl":"",
     "kakaoUrl":       "",
     "githubUrl":      "",
-    "cvFullUrl":       "/cv/Jang_Gukhwa_CV.pdf"
+    "_cvHelp": "CV 는 2종. cvFullUrl = 영문판(기존 URL 유지), cvKoUrl = 국문판. 국문 페이지('/')는 두 버튼, 영문 페이지('/en')는 영문 버튼 하나만 렌더한다.",
+    "cvFullUrl":       "/cv/Jang_Gukhwa_CV.pdf",
+    "cvKoUrl":         "/cv/Jang_Gukhwa_CV_KR.pdf",
+    "cvLabelKo":       { "ko": "CV 다운로드 (국문)", "en": "Download CV (Korean)" },
+    "cvLabelEn":       { "ko": "CV 다운로드 (영문)", "en": "Download CV (English)" }
   }
 }

@@ -159,10 +159,24 @@ const invitedTypeLabels =
             <span data-only="ko">{hero.ctaSecondary.ko}</span>
             <span data-only="en">{hero.ctaSecondary.en}</span>
           </a>
-          <a href={contact.cvFullUrl} download class="btn btn-outline btn-primary gap-2">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-            <span data-only="ko">CV 다운로드</span><span data-only="en">Download CV</span>
-          </a>
+          {/* CV 다운로드 — 국문 페이지는 국문·영문 2버튼, 영문 페이지는 영문 1버튼 (lang prop 분기) */}
+          {lang === "ko" ? (
+            <>
+              <a href={contact.cvKoUrl} download class="btn btn-outline btn-primary gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>{contact.cvLabelKo.ko}</span>
+              </a>
+              <a href={contact.cvFullUrl} download class="btn btn-outline btn-primary gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>{contact.cvLabelEn.ko}</span>
+              </a>
+            </>
+          ) : (
+            <a href={contact.cvFullUrl} download class="btn btn-outline btn-primary gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Download CV</span>
+            </a>
+          )}
         </div>
       </div>
     </div>
@@ -750,7 +764,22 @@ const invitedTypeLabels =
           </a>
         )}
 
-        <!-- CV download — full CV (PDF) -->
+        <!-- CV download — full CV (PDF). 국문 페이지는 국문·영문 2카드, 영문 페이지는 영문 1카드 -->
+        {lang === "ko" && (
+          <a href={contact.cvKoUrl} download class="group flex items-center gap-3 p-4 rounded-2xl bg-white/8 hover:bg-white/14 border border-white/15 hover:border-white/35 hover:-translate-y-px transition-all duration-300">
+            <div class="contact-icon-wrap shrink-0 w-10 h-10 rounded-xl bg-white/12 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="type-caption mb-1.5">CV (KO)</p>
+              <p class="type-body contact-text-primary" style="font-weight:550;">{contact.cvLabelKo.ko} (PDF)</p>
+            </div>
+          </a>
+        )}
         <a href={contact.cvFullUrl} download class="group flex items-center gap-3 p-4 rounded-2xl bg-white/8 hover:bg-white/14 border border-white/15 hover:border-white/35 hover:-translate-y-px transition-all duration-300">
           <div class="contact-icon-wrap shrink-0 w-10 h-10 rounded-xl bg-white/12 flex items-center justify-center">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -760,8 +789,8 @@ const invitedTypeLabels =
             </svg>
           </div>
           <div class="min-w-0 flex-1">
-            <p class="type-caption mb-1.5">CV</p>
-            <p class="type-body contact-text-primary" style="font-weight:550;"><span data-only="ko">CV 다운로드 (PDF)</span><span data-only="en">Download CV (PDF)</span></p>
+            <p class="type-caption mb-1.5">{lang === "ko" ? "CV (EN)" : "CV"}</p>
+            <p class="type-body contact-text-primary" style="font-weight:550;">{lang === "ko" ? `${contact.cvLabelEn.ko} (PDF)` : "Download CV (PDF)"}</p>
           </div>
         </a>
       </div>
